@@ -24,7 +24,7 @@ import urllib.request
 from html.parser import HTMLParser
 from pathlib import Path
 
-DOWNLOAD_PAGE = "https://uscode.house.gov/download/download.shtml"
+DOWNLOAD_PAGE = "https://uscode.house.gov/download.html"
 
 
 class LinkParser(HTMLParser):
