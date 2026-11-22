@@ -1,6 +1,6 @@
 {
-  "releasePoint": "119-120",
-  "updated": "2026-10-09",
+  "releasePoint": "119-142",
+  "updated": "2026-11-13",
   "titles": [
     {
       "number": "1",
@@ -96005,6 +96005,12 @@
                   "identifier": "/us/usc/t15/s45f"
                 },
                 {
+                  "number": "45g",
+                  "numText": "§ 45g.",
+                  "heading": "Romance scam prevention",
+                  "identifier": "/us/usc/t15/s45g"
+                },
+                {
                   "number": "46",
                   "numText": "§ 46.",
                   "heading": "Additional powers of Commission",
@@ -122865,6 +122871,26 @@
             },
             {
               "type": "subchapter",
+              "number": "LIX–JJJ",
+              "heading": "CHIRICAHUA NATIONAL PARK",
+              "identifier": "/us/usc/t16/ch1/schLIX–JJJ",
+              "children": [
+                {
+                  "number": "410llll",
+                  "numText": "§ 410llll.",
+                  "heading": "Designation of Chiricahua National Park, Arizona",
+                  "identifier": "/us/usc/t16/s410llll"
+                },
+                {
+                  "number": "410llll–1",
+                  "numText": "§ 410llll–1.",
+                  "heading": "Traditional cultural and religious sites",
+                  "identifier": "/us/usc/t16/s410llll–1"
+                }
+              ]
+            },
+            {
+              "type": "subchapter",
               "number": "LX",
               "heading": "NATIONAL MILITARY PARKS",
               "identifier": "/us/usc/t16/ch1/schLX",
@@ -123888,6 +123914,12 @@
                   "numText": "§ 430h–14.",
                   "heading": "Vicksburg National Military Park",
                   "identifier": "/us/usc/t16/s430h–14"
+                },
+                {
+                  "number": "430h–15",
+                  "numText": "§ 430h–15.",
+                  "heading": "Vicksburg National Military Park conveyance and boundary modification",
+                  "identifier": "/us/usc/t16/s430h–15"
                 },
                 {
                   "number": "430i",
@@ -249642,16 +249674,16 @@
                           "identifier": "/us/usc/t26/s6695"
                         },
                         {
-                          "number": "6695B",
-                          "numText": "§ 6695B.",
-                          "heading": "Penalty for substantial misstatements on certification provided by supplier",
-                          "identifier": "/us/usc/t26/s6695B"
-                        },
-                        {
                           "number": "6695A",
                           "numText": "§ 6695A.",
                           "heading": "Substantial and gross valuation misstatements attributable to incorrect appraisals",
                           "identifier": "/us/usc/t26/s6695A"
+                        },
+                        {
+                          "number": "6695B",
+                          "numText": "§ 6695B.",
+                          "heading": "Penalty for substantial misstatements on certification provided by supplier",
+                          "identifier": "/us/usc/t26/s6695B"
                         },
                         {
                           "number": "6696",
@@ -259923,6 +259955,12 @@
               "numText": "§ 569.",
               "heading": "Security detail",
               "identifier": "/us/usc/t29/s569"
+            },
+            {
+              "number": "570",
+              "numText": "§ 570.",
+              "heading": "Training for Department personnel to identify human trafficking",
+              "identifier": "/us/usc/t29/s570"
             }
           ]
         },

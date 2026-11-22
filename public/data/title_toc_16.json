@@ -2,8 +2,8 @@
   "number": "16",
   "name": "Conservation",
   "identifier": "/us/usc/t16",
-  "version": "Online@119-120",
-  "updated": "2026-09-30",
+  "version": "Online@119-142",
+  "updated": "2026-10-23",
   "children": [
     {
       "type": "chapter",
@@ -8383,6 +8383,26 @@
         },
         {
           "type": "subchapter",
+          "number": "LIX–JJJ",
+          "heading": "CHIRICAHUA NATIONAL PARK",
+          "identifier": "/us/usc/t16/ch1/schLIX–JJJ",
+          "children": [
+            {
+              "number": "410llll",
+              "numText": "§ 410llll.",
+              "heading": "Designation of Chiricahua National Park, Arizona",
+              "identifier": "/us/usc/t16/s410llll"
+            },
+            {
+              "number": "410llll–1",
+              "numText": "§ 410llll–1.",
+              "heading": "Traditional cultural and religious sites",
+              "identifier": "/us/usc/t16/s410llll–1"
+            }
+          ]
+        },
+        {
+          "type": "subchapter",
           "number": "LX",
           "heading": "NATIONAL MILITARY PARKS",
           "identifier": "/us/usc/t16/ch1/schLX",
@@ -9406,6 +9426,12 @@
               "numText": "§ 430h–14.",
               "heading": "Vicksburg National Military Park",
               "identifier": "/us/usc/t16/s430h–14"
+            },
+            {
+              "number": "430h–15",
+              "numText": "§ 430h–15.",
+              "heading": "Vicksburg National Military Park conveyance and boundary modification",
+              "identifier": "/us/usc/t16/s430h–15"
             },
             {
               "number": "430i",

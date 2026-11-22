@@ -2,8 +2,8 @@
   "number": "26",
   "name": "Internal Revenue Code",
   "identifier": "/us/usc/t26",
-  "version": "Online@119-120",
-  "updated": "2026-09-24",
+  "version": "Online@119-142",
+  "updated": "2026-11-13",
   "children": [
     {
       "type": "subtitle",
@@ -14455,16 +14455,16 @@
                       "identifier": "/us/usc/t26/s6695"
                     },
                     {
-                      "number": "6695B",
-                      "numText": "§ 6695B.",
-                      "heading": "Penalty for substantial misstatements on certification provided by supplier",
-                      "identifier": "/us/usc/t26/s6695B"
-                    },
-                    {
                       "number": "6695A",
                       "numText": "§ 6695A.",
                       "heading": "Substantial and gross valuation misstatements attributable to incorrect appraisals",
                       "identifier": "/us/usc/t26/s6695A"
+                    },
+                    {
+                      "number": "6695B",
+                      "numText": "§ 6695B.",
+                      "heading": "Penalty for substantial misstatements on certification provided by supplier",
+                      "identifier": "/us/usc/t26/s6695B"
                     },
                     {
                       "number": "6696",

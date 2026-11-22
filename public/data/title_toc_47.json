@@ -2,8 +2,8 @@
   "number": "47",
   "name": "Telecommunications",
   "identifier": "/us/usc/t47",
-  "version": "Online@119-120",
-  "updated": "2026-09-09",
+  "version": "Online@119-142",
+  "updated": "2026-10-27",
   "children": [
     {
       "type": "chapter",

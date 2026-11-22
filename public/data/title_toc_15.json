@@ -2,8 +2,8 @@
   "number": "15",
   "name": "Commerce And Trade",
   "identifier": "/us/usc/t15",
-  "version": "Online@119-120",
-  "updated": "2026-09-09",
+  "version": "Online@119-142",
+  "updated": "2026-10-23",
   "children": [
     {
       "type": "chapter",
@@ -462,6 +462,12 @@
               "numText": "§ 45f.",
               "heading": "Collection, verification, and disclosure of information by online marketplaces to inform consumers",
               "identifier": "/us/usc/t15/s45f"
+            },
+            {
+              "number": "45g",
+              "numText": "§ 45g.",
+              "heading": "Romance scam prevention",
+              "identifier": "/us/usc/t15/s45g"
             },
             {
               "number": "46",
