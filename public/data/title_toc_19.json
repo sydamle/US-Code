@@ -2,8 +2,8 @@
   "number": "19",
   "name": "Customs Duties",
   "identifier": "/us/usc/t19",
-  "version": "Online@119-142",
-  "updated": "2026-09-09",
+  "version": "Online@119-149",
+  "updated": "2026-11-27",
   "children": [
     {
       "type": "chapter",

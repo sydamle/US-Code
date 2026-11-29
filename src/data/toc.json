@@ -1,6 +1,6 @@
 {
-  "releasePoint": "119-142",
-  "updated": "2026-11-13",
+  "releasePoint": "119-149",
+  "updated": "2026-11-27",
   "titles": [
     {
       "number": "1",
@@ -116608,52 +116608,10 @@
               "identifier": "/us/usc/t16/ch1/schXVIII",
               "children": [
                 {
-                  "number": "159",
-                  "numText": "§ 159.",
-                  "heading": "Establishment; boundaries",
-                  "identifier": "/us/usc/t16/s159"
-                },
-                {
-                  "number": "159a",
-                  "numText": "§ 159a.",
-                  "heading": "Acceptance of donations",
-                  "identifier": "/us/usc/t16/s159a"
-                },
-                {
-                  "number": "159b",
-                  "numText": "§ 159b.",
-                  "heading": "Administration, protection, and development",
-                  "identifier": "/us/usc/t16/s159b"
-                },
-                {
-                  "number": "159c",
-                  "numText": "§ 159c.",
-                  "heading": "Completion of establishment",
-                  "identifier": "/us/usc/t16/s159c"
-                },
-                {
-                  "number": "159d",
-                  "numText": "§ 159d.",
-                  "heading": "Acceptance of General Philip Schuyler Mansion property",
-                  "identifier": "/us/usc/t16/s159d"
-                },
-                {
-                  "number": "159e",
-                  "numText": "§ 159e.",
-                  "heading": "Revision of boundary; additional acreage; authorization of appropriations",
-                  "identifier": "/us/usc/t16/s159e"
-                },
-                {
-                  "number": "159f",
-                  "numText": "§ 159f.",
-                  "heading": "Enactment of revision",
-                  "identifier": "/us/usc/t16/s159f"
-                },
-                {
-                  "number": "159g",
-                  "numText": "§ 159g.",
-                  "heading": "Acquisition of lands",
-                  "identifier": "/us/usc/t16/s159g"
+                  "number": "159 to 159g",
+                  "numText": "§§ 159 to 159g.",
+                  "heading": "Transferred",
+                  "identifier": "/us/usc/t16/s159...159g"
                 }
               ]
             },
@@ -124208,6 +124166,54 @@
                   "numText": "§ 430vv.",
                   "heading": "River Raisin National Battlefield Park",
                   "identifier": "/us/usc/t16/s430vv"
+                },
+                {
+                  "number": "430ww",
+                  "numText": "§ 430ww.",
+                  "heading": "Establishment of Saratoga National Battlefield Park; boundaries",
+                  "identifier": "/us/usc/t16/s430ww"
+                },
+                {
+                  "number": "430ww–1",
+                  "numText": "§ 430ww–1.",
+                  "heading": "Acceptance of donations",
+                  "identifier": "/us/usc/t16/s430ww–1"
+                },
+                {
+                  "number": "430ww–2",
+                  "numText": "§ 430ww–2.",
+                  "heading": "Administration, protection, and development",
+                  "identifier": "/us/usc/t16/s430ww–2"
+                },
+                {
+                  "number": "430ww–3",
+                  "numText": "§ 430ww–3.",
+                  "heading": "Completion of establishment",
+                  "identifier": "/us/usc/t16/s430ww–3"
+                },
+                {
+                  "number": "430ww–4",
+                  "numText": "§ 430ww–4.",
+                  "heading": "Acceptance of General Philip Schuyler Mansion property",
+                  "identifier": "/us/usc/t16/s430ww–4"
+                },
+                {
+                  "number": "430ww–5",
+                  "numText": "§ 430ww–5.",
+                  "heading": "Revision of boundary; additional acreage; authorization of appropriations",
+                  "identifier": "/us/usc/t16/s430ww–5"
+                },
+                {
+                  "number": "430ww–6",
+                  "numText": "§ 430ww–6.",
+                  "heading": "Enactment of revision",
+                  "identifier": "/us/usc/t16/s430ww–6"
+                },
+                {
+                  "number": "430ww–7",
+                  "numText": "§ 430ww–7.",
+                  "heading": "Acquisition of lands",
+                  "identifier": "/us/usc/t16/s430ww–7"
                 }
               ]
             },
@@ -142117,7 +142123,7 @@
                 {
                   "number": "1870",
                   "numText": "§ 1870.",
-                  "heading": "Required possession of descending devices",
+                  "heading": "Repealed. Pub. L. 116–340, § 3(e)(3), Jan. 13, 2021, 134 Stat. 5129",
                   "identifier": "/us/usc/t16/s1870"
                 }
               ]
