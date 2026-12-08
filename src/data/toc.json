@@ -1,6 +1,6 @@
 {
-  "releasePoint": "119-149",
-  "updated": "2026-11-27",
+  "releasePoint": "119-154",
+  "updated": "2026-12-07",
   "titles": [
     {
       "number": "1",
@@ -115586,6 +115586,12 @@
                   "numText": "§ 47f.",
                   "heading": "Inapplicability of certain laws to lands acquired under section 47e",
                   "identifier": "/us/usc/t16/s47f"
+                },
+                {
+                  "number": "47g",
+                  "numText": "§ 47g.",
+                  "heading": "Transfer of administrative jurisdiction over certain Federal land in the State of California",
+                  "identifier": "/us/usc/t16/s47g"
                 },
                 {
                   "number": "48",
@@ -288816,6 +288822,12 @@
                       "numText": "§ 21131.",
                       "heading": "Repealed. Pub. L. 119–60, div. H, title LXXXII, § 8202(h), Dec. 18, 2025, 139 Stat. 1844",
                       "identifier": "/us/usc/t34/s21131"
+                    },
+                    {
+                      "number": "21132",
+                      "numText": "§ 21132.",
+                      "heading": "Modernizing law enforcement’s ability to store child pornography, child obscenity, and intimate visual depictions of minors and limited liability for approved vendors",
+                      "identifier": "/us/usc/t34/s21132"
                     }
                   ]
                 }
