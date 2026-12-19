@@ -2,8 +2,8 @@
   "number": "41",
   "name": "Public Contracts",
   "identifier": "/us/usc/t41",
-  "version": "Online@119-154",
-  "updated": "2026-04-17",
+  "version": "Online@119-162not155",
+  "updated": "2026-12-17",
   "children": [
     {
       "type": "subtitle",
@@ -890,6 +890,12 @@
                   "numText": "§ 3312.",
                   "heading": "Database on price trends of items and services under Federal contracts",
                   "identifier": "/us/usc/t41/s3312"
+                },
+                {
+                  "number": "3313",
+                  "numText": "§ 3313.",
+                  "heading": "Flexibility in contractor education requirements",
+                  "identifier": "/us/usc/t41/s3313"
                 }
               ]
             },

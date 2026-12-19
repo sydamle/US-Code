@@ -2,8 +2,8 @@
   "number": "15",
   "name": "Commerce And Trade",
   "identifier": "/us/usc/t15",
-  "version": "Online@119-154",
-  "updated": "2026-10-23",
+  "version": "Online@119-162not155",
+  "updated": "2026-12-17",
   "children": [
     {
       "type": "chapter",
@@ -10404,6 +10404,12 @@
           "identifier": "/us/usc/t15/s2056f"
         },
         {
+          "number": "2056g",
+          "numText": "§ 2056g.",
+          "heading": "Consumer product safety standard for certain batteries",
+          "identifier": "/us/usc/t15/s2056g"
+        },
+        {
           "number": "2057",
           "numText": "§ 2057.",
           "heading": "Banned hazardous products",
@@ -15044,7 +15050,7 @@
         {
           "number": "6304",
           "numText": "§ 6304.",
-          "heading": "Safety standards",
+          "heading": "Safety and industry standards",
           "identifier": "/us/usc/t15/s6304"
         },
         {
@@ -15142,6 +15148,12 @@
           "numText": "§ 6312.",
           "heading": "Professional boxing matches conducted on Indian reservations",
           "identifier": "/us/usc/t15/s6312"
+        },
+        {
+          "number": "6312a",
+          "numText": "§ 6312a.",
+          "heading": "Unified boxing organizations",
+          "identifier": "/us/usc/t15/s6312a"
         },
         {
           "number": "6313",
